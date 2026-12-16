@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B38660"/><stop offset="1" stop-color="#7F5233"/></linearGradient></defs>
+<rect width="1200" height="600" fill="url(#g)"/>
+<g transform="translate(600 282)" fill="none" stroke="#FFFBF5" stroke-opacity=".75" stroke-width="3">
+<circle r="108"/><circle r="79"/><circle r="43" stroke-dasharray="6 8"/>
+</g>
+<text x="600" y="473" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#FFFBF5" fill-opacity=".9">Foto do projeto</text>
+</svg>
